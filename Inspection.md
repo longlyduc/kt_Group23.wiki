@@ -33,8 +33,18 @@ Pha này sẽ sửa chữa các vấn đề được phát hiện trong bước 
 * Follow-up (Theo sát):
 Kết quả của phần Rework sẽ được xác nhận lại và kiểm tra việc sửa chữa có gây ra vấn đề khác hay không. Sau đó tổng kết các báo cáo của quá trình thanh tra mã nguồn. Các báo cáo sẽ được gửi đến nhóm Developers.
 
+# **CÁC LỖI CẦN PHẢI DÙNG PHƯƠNG PHÁP INSPECTION**
+Checklist liệt kê các lỗi mà người lập trình thường phạm phải. Đây là kết quả của 1 lịch sử thanh tra mã nguồn bởi nhiều người, và ta có thể bỏ bớt/thêm mới các lỗi nếu thấy cần thiết. Các lỗi mà người lập trình thường phạm phải ₫ược phân loại thành các nhóm chính :
+*  Các lỗi truy xuất dữ liệu (Data Reference Errors)
+*  Các lỗi ₫ịnh nghĩa/khai báo dữ liệu (Data-Declaration Errors)
+*  Các lỗi tính toán (Computation Errors)
+*  Các lỗi so sánh (Comparison Errors)
+*  Các lỗi luồng ₫iều khiển (Control-Flow Errors)
+*  Các lỗi giao tiếp (Interface Errors)
+*  Các lỗi nhập/xuất (Input/Output Errors)
+*  Các lỗi khác (Other Checks)
+
 
 # **MỘT SỐ LỜI KHUYÊN KHI THANH TRA MÃ NGUỒN**
 * Tránh kiểm tra việc tuân thủ coding standard cho đến khi Testing (kiểm tra coding standard sau khi Test – khi mà hầu hết code đã hoàn thiện).
 * Kiểm tra sự phù hợp về ngữ nghĩa của code sau khi Testing, nhằm tránh việc làm mất tập trung do các lỗi đơn giản.
-
