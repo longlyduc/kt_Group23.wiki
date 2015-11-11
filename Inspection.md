@@ -9,7 +9,7 @@ Thanh tra mã nguồn là 1 tập hợp các thủ tục và các kỹ thuật d
 * Giảm chi phí bảo trì phần mềm.
 * Được yêu cầu bởi 1 số tiêu chuẩn như ISO, IEEE,…
 
-# **CÁC PHA TRONG QUÁ TRÌNH INSPECTION **
+# CÁC PHA TRONG QUÁ TRÌNH INSPECTION
 * Planning (Lên kế hoạch):
 Lập kế hoạch thanh tra mã nguồn là cần thiết để tối ưu hóa chi phí:
 Nếu thanh tra quá sớm : các lỗi được phát hiện có khả năng bị lặp lại.
