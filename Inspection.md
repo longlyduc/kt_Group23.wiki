@@ -16,14 +16,14 @@ Nếu thanh tra quá sớm : các lỗi được phát hiện có khả năng b�
 Nếu thanh tra quá trễ : các lỗi có thể trở nên nghiêm trọng  mất nhiều chi phí sửa lỗi.
 
 * Overview (Xem xét tổng quan):
-Do moderator và author tiến hành. Pha này có mục đích đảm bảo các inspector có được đầy đủ thông tin về các thành phần trong chương trình. Các inspector phải sử dụng được các tài liệu, đặc tả, checklist, …
+Do ngườichịu trách nhiệm và tác giả tiến hành. Pha này có mục đích đảm bảo các inspector có được đầy đủ thông tin về các thành phần trong chương trình. Các inspector phải sử dụng được các tài liệu, đặc tả, checklist, …
 
 * Preparation (Chuẩn bị):
-Các inspector sẽ kiểm tra sự sẵn sàng của các phần sẽ được kiểm tra. Các thông tin hỗ trợ cần thiết đã thu thập được. Kiểm tra vai trò của các hoạt động của từng inspector.
+Các inspector sẽ kiểm tra sự sẵn sàng của các phần sẽ được kiểm tra. Các thông tin hỗ trợ cần thiết đã thu thập được. 
 
 * Examinate (Kiểm tra):
 Pha này thường được kiểm tra bằng Checklist. Checklist nên bao gồm: Nhiều câu hỏi đơn giản để đánh giá cú pháp đồng thời cần ít câu hỏi phức tạp để đánh giá ngữ nghĩa.
-1 checklist thông thướng sẽ có cấu trúc như sau: Mở đầu sẽ là phân loại các phần cần được kiểm tra, loại hình kiểm tra có thể thực hiện được dựa vào Checklist và yêu cầu trình độ chuyện môn. Tiếp theo sẽ là danh sách các tính năng của phần được kiểm tra và danh sách các mục cần được kiểm tra ( đối với từng tính năng ).
+1 checklist thông thường sẽ có cấu trúc như sau: Mở đầu sẽ là phân loại các phần cần được kiểm tra, loại hình kiểm tra có thể thực hiện được dựa vào Checklist và yêu cầu trình độ chuyện môn. Tiếp theo sẽ là danh sách các tính năng của phần được kiểm tra và danh sách các mục cần được kiểm tra ( đối với từng tính năng ).
 
 
 * Rework (Sửa chữa vấn đề):
@@ -35,14 +35,14 @@ Kết quả của phần Rework sẽ được xác nhận lại và kiểm tra v
 
 # **CÁC LỖI CẦN PHẢI DÙNG PHƯƠNG PHÁP INSPECTION**
 Checklist liệt kê các lỗi mà người lập trình thường phạm phải. Đây là kết quả của 1 lịch sử thanh tra mã nguồn bởi nhiều người, và ta có thể bỏ bớt/thêm mới các lỗi nếu thấy cần thiết. Các lỗi mà người lập trình thường phạm phải ₫ược phân loại thành các nhóm chính :
-*  Các lỗi truy xuất dữ liệu (Data Reference Errors)
-*  Các lỗi ₫ịnh nghĩa/khai báo dữ liệu (Data-Declaration Errors)
-*  Các lỗi tính toán (Computation Errors)
-*  Các lỗi so sánh (Comparison Errors)
-*  Các lỗi luồng ₫iều khiển (Control-Flow Errors)
-*  Các lỗi giao tiếp (Interface Errors)
-*  Các lỗi nhập/xuất (Input/Output Errors)
-*  Các lỗi khác (Other Checks)
+*  Các lỗi truy xuất dữ liệu (Data Reference Errors):
+*  Các lỗi ₫ịnh nghĩa/khai báo dữ liệu (Data-Declaration Errors):
+*  Các lỗi tính toán (Computation Errors):
+*  Các lỗi so sánh (Comparison Errors):
+*  Các lỗi luồng ₫iều khiển (Control-Flow Errors):
+*  Các lỗi giao tiếp (Interface Errors):
+*  Các lỗi nhập/xuất (Input/Output Errors):
+*  Các lỗi khác (Other Checks):
 
 
 # **MỘT SỐ LỜI KHUYÊN KHI THANH TRA MÃ NGUỒN**
