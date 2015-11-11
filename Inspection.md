@@ -1,4 +1,4 @@
-#** GIỚI THIỆU INSPECTION TRONG KIỂM THỬ PHẦN MỀM.**
+# GIỚI THIỆU INSPECTION TRONG KIỂM THỬ PHẦN MỀM.
 Thanh tra mã nguồn là 1 tập hợp các thủ tục và các kỹ thuật dò lỗi cho việc đọc các nhóm mã lệnh. Một nhóm kiểm duyệt thường gồm 4 người. Một trong số đó đóng vai trò là người điều tiết – một lập trình viên lão luyện và không được là tác giả của chương trình và phải không quen với các chi tiết của chương trình. Người điều tiết có nhiệm vụ: phân phối nguyên liệu và lập lịch cho các buổi kiểm duyệt, chỉ đạo phiên làm việc, ghi lại tất cả các lỗi được tìm thấy và đảm bảo là các lỗi sau đó được sửa. Thành viên thứ hai là một lập trình viên. Các thành viên còn lại trong nhóm thường là nhà thiết kế của chương trình ( nếu nhà thiết kế khác lập trình viên) và một chuyên viên kiểm thử.
 
 # **TẠI SAO LẠI PHẢI SỬ DỤNG INSPECTION**
