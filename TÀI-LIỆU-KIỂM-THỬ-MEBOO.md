@@ -53,7 +53,7 @@ Chú trọng tới kiểm thử hộp đen
 
 Quan điểm cá nhân về: thẩm mĩ, tính đúng đắn, tính hợp lí…
 
-### Checklist về kiểm thử :
+### Checklist về kiểm thử
 
 Với vùng chữ:
 
