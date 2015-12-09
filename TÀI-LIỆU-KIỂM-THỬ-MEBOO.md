@@ -1,4 +1,4 @@
-# I.	Kế hoạch:
+# I.	Kế hoạch
 ## 1.	Giới thiệu qua về đối tượng kiểm thử 
 Chương trình ứng dụng Meboo là một dịch vụ phần mềm Y tế với mục tiêu hỗ trợ người dùng chăm lo sức khỏe cho bản thân và gia đình bằng các tính năng và thông tin cơ bản, hữu ích. (ỨNG DỤNG KHÔNG CÓ QUẢNG CÁO GÂY KHÓ CHỊU CHO NGƯỜI DÙNG) 
 Chương trình ứng dụng bao gồm các chức năng sau: 
