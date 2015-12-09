@@ -91,9 +91,9 @@ Với các dữ liệu khác:
 17 . SĐT, các số đó có bắt buộc gõ chữ số hay không?
 
 ## 2.	Cách tạo test case :
- •	Nhập vào các dữ liệu đặc biệt: 
+* Nhập vào các dữ liệu đặc biệt: 
 Kích thước quá lớn dễ gây tràn, sai kiểu,…
- •	Kiểm tra tính đúng đắn/hợp lí của các tính năng
+* Kiểm tra tính đúng đắn/hợp lí của các tính năng
 
 ## 3.	Các tính năng, nội dung cần kiểm thử
 Tất cả các tính năng có trong trang web theo các tài khoản dùng thử mà web cung cấp sẵn
