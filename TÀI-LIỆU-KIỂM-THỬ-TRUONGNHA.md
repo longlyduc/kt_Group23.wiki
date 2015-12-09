@@ -92,7 +92,7 @@ Với các dữ liệu khác:
 
 ## 2.	Cách tạo test case :
 •	Nhập vào các dữ liệu đặc biệt: 
-Kích thước quá lớn dễ gây tràn, sai kiểu,…..
+Kích thước quá lớn dễ gây tràn, sai kiểu,…
 •	Kiểm tra tính đúng đắn/hợp lí của các tính năng
 
 ## 3.	Các tính năng, nội dung cần kiểm thử
