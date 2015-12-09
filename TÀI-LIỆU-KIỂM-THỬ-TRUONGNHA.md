@@ -41,9 +41,10 @@ Kiểm thử: Tất cả các thành viên
 
 Chú trọng tới kiểm thử hộp đen
 
-- Đánh giá cá nhân:
 
-Quan điểm cá nhân về: thẩm mĩ, tính đúng đắn, tính hợp lí…
+Đánh giá cá nhân:
+
+- Quan điểm cá nhân về: thẩm mĩ, tính đúng đắn, tính hợp lí…
 
 ### Checklist về kiểm thử :
 
